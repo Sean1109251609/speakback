@@ -26,6 +26,7 @@
     <h2>一句话版本</h2>
     <ul>
       <li>第一次录音前，App 会问你要不要用「云端识别」。同意后，日记和回答问题的录音默认分段经过我们的服务器，发给语音转文字服务（OpenAI 或微软 Azure）转成文字；我们的服务器不保存录音。选择「只在手机上识别」或在「设置」里关掉，录音就只在你的手机上转成文字，转完自动删除，不会上传。</li>
+      <li>免按键对练默认在手机上识别。只有同时开启「云端识别」和本次英文对练的「云端复听」，才会在你停顿后把短句或没听清的回答片段经我们的服务器发给 OpenAI 或微软 Azure 转写。每段最多 12 秒，手机不将它保存成录音文件。每次重新打开对练时，云端复听默认关闭。</li>
       <li>只有转好的文字（或你复习时打的字）会经过我们的服务器发给 Anthropic 的 Claude，生成复盘卡、英文日记和对话题目；我们不保存这些文字。第一次使用前会征求你的同意。</li>
       <li>点喇叭听示范发音时，要读的那一句英文（不含你的录音）会经过我们的服务器发给 OpenAI 合成真人语音（没有配置 OpenAI 时改用微软 Azure）。在「设置」关闭「真人示范发音（OpenAI）」后，改用手机自带的声音读，句子不会发出去。</li>
       <li>如果录音或导入的录音里有别人说话，请先征得对方同意：他们说的话也会转成文字，一起发给 AI。</li>
@@ -86,6 +87,7 @@
     <h2>In short</h2>
     <ul>
       <li>Before your first recording, the app asks whether to use Cloud Transcription. If you agree, diary and answer recordings go in pieces through our server to a speech-to-text service (OpenAI or Microsoft Azure) by default. Our server doesn't keep them. If you choose to keep it on your iPhone, or turn it off in Settings, recordings are turned into text on your phone and deleted afterwards; they are never uploaded.</li>
+      <li>Hands-free practice starts with on-device captions. Only when both Cloud Transcription and cloud recheck for this English chat are enabled do short or unclear replies go through our server to OpenAI or Microsoft Azure after a pause. Clips are at most 12 seconds and are never saved as audio files on the phone. Recheck resets to off each time you reopen a chat.</li>
       <li>Only the transcribed text (or text you type in review) goes through our server to Anthropic's Claude to create feedback cards, your English diary and chat questions. We don't store that text. The app asks for your permission before the first use.</li>
       <li>When you tap the speaker to hear a sentence, that one English sentence (never your recordings) goes through our server to OpenAI to make a natural voice (or to Microsoft Azure, if OpenAI isn't set up). Turn off Natural Voice (OpenAI) in Settings and your phone's own voice reads it instead; nothing is sent.</li>
       <li>If other people can be heard in a recording, or one you import, ask them first: what they say is also turned into text and sent to the AI.</li>
