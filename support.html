@@ -6,10 +6,10 @@
 <title>帮助与支持 · 说过就会 SpeakBack</title>
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="guide-page">
 <header>
   <div class="wrap">
-    <img src="icon.png" alt="">
+    <img src="pip.png" width="84" height="84" alt="">
     <div>
       <h1>帮助与支持 · Support</h1>
       <p>说过就会 SpeakBack · IWAVE LLC</p>
@@ -17,16 +17,25 @@
   </div>
 </header>
 <main class="wrap">
-  <nav class="lang"><a href="#zh">中文</a><a href="#en">English</a><a href="privacy.html">隐私政策 Privacy</a></nav>
+  <nav class="lang" aria-label="Language"><a href="#zh">中文</a><a href="#en">English</a><a href="privacy.html">隐私政策 Privacy</a></nav>
 
   <section id="zh" lang="zh-Hans">
+    <h2>和 Pip 练第一句</h2>
+    <p class="intro">「我在咖啡店偶遇了一位老朋友。」<br><strong lang="en">I ran into an old friend at the café.</strong></p>
+    <p>在 2.3 版首次打开时，点「和 Pip 试一轮」。选一件小事，回答 Pip 的追问，再试着把 <span lang="en">ran into</span> 放回整句话。示例不录音、不保存，也不消耗复盘额度。</p>
+    <p>可以点「先随便看看」跳过。已经用过的用户升级后直接进入首页。想自己练一遍，随时打开首页右上角的「设置」，进入「使用指南」。</p>
+    <h2>用自己的经历练习</h2>
+    <ol class="steps">
+      <li><h3>记一篇语音日记</h3><p>从首页进入「日记本」，点「录语音日记」，再点麦克风。用中文或英文讲讲今天去了哪儿、遇到了谁。点「说完了」后查看英文日记，听错的地方可以改。当天再录会接在同一页。</p></li>
+      <li><h3>挑一页和 Pip 聊</h3><p>打开日记，点「和 Pip 聊这篇」，确认要分享的内容后再开始。没有日记时，直接点首页「和 Pip 聊」，试试自由聊天或场景对练。</p></li>
+      <li><h3>找到合适的节奏</h3><p>想改好文字再发，选「逐句聊」。在支持的设备上，选「免按键」就能停顿后自动接话，也可以开口打断 Pip。想多想几秒就开「多等我一下」。手机不支持时，切回逐句聊。</p></li>
+      <li><h3>复盘，收下想用的说法</h3><p>点「结束并复盘」，整段聊天只用一次复盘额度。看看哪些话能说得更自然，用书签调整想保留的说法。在底部「说法本」里可以找到意思和根据原话改写的例句。</p></li>
+      <li><h3>看见空格，凭记忆说整句</h3><p>从首页「今日任务」进入复习。看意思，按住麦克风把整句说出来。卡住了就点「提示」，再点「下一条提示」或「看答案」，不用每次都录音。也可以听示范，换个地点再说一遍。</p></li>
+    </ol>
     <h2>联系我们</h2>
     <p>有问题、建议或发现 bug，请写信到 <a href="mailto:support@wuniverse.com">support@wuniverse.com</a>。附上手机型号、iOS 版本和截图，我们会更快定位问题。</p>
 
     <h2>常见问题</h2>
-    <h3>怎么开始？</h3>
-    <p>有两种模式。「日记模式」：点底部中间的录音按钮，讲讲今天做了什么，说中文英文都行，说完 AI 帮你写成英文日记，并告诉你怎么说更地道。「对话模式」：按住录音按钮（或在首页点「对话模式」），AI 会问你有趣的问题，有些来自你的日记，录音回答或者换下一题。复盘卡里的地道表达可以一键收藏，变成用你自己说过的句子挖空的「口语填空」卡，按艾宾浩斯路线在第 1、2、4、7、15、30 天出现在「复习」里；当天复习完还可以再练几遍。</p>
-
     <h3>说得快、口语多的时候识别不准</h3>
     <p>用「云端识别」：第一次录音前 App 会问你一次，同意后默认使用；如果当时选了只在手机上识别，可以在「设置」打开「云端识别（更准）」。录音会分段经过我们的服务器，交给专业的语音转文字服务（OpenAI 或微软 Azure）转成文字，转完不保存。也可以在转写页点任何一句话手动改字；不改的话，AI 也会按上下文改正听错的词。</p>
 
@@ -37,7 +46,7 @@
     <p>复盘、英文日记、对话题目和复习判断由 Anthropic 的 Claude 生成，需要把转好的文字发过去；录音本身不会发给 Claude。可以随时在 App 的「设置」关闭，详见<a href="privacy.html">隐私政策</a>。</p>
 
     <h3>免费版和 Pro 有什么区别？</h3>
-    <p>免费版每月 30 次：每录一段、生成一张复盘卡算 1 次；复习判断不占这 30 次（每天 60 次）。Pro 不限次数（为防止滥用，每天最多 40 张复盘卡、400 次复习判断）。Pro 月付 $5.99，年付 $49.99（含 1 周免费试用）。表达库和复习卡片不限量。</p>
+    <p>免费版每月有 30 次复盘额度，每天最多 60 次 AI 复习判断。Pro 每天最多 40 次复盘和 400 次 AI 复习判断。聊天和语音服务另有每日用量限制。价格及试用资格以 App Store 购买页面为准。</p>
 
     <h3>怎么取消订阅？</h3>
     <p>打开 iPhone「设置 › 你的名字 › 订阅」，选「说过就会 Pro」，点「取消订阅」。要在当前周期结束前至少 24 小时取消，才不会续费。</p>
@@ -48,21 +57,30 @@
     <h3>怎么申请退款？</h3>
     <p>App Store 的付款和退款由 Apple 处理，请到 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> 申请。</p>
 
-    <h3>换手机后，表达库和学习记录还在吗？</h3>
-    <p>在。「设置」里的「自动备份到 iCloud」默认打开，会把表达库、复盘卡、日记和打卡记录存到你自己的 iCloud；换手机或重装后，用同一个 Apple 账户登录，在「设置」点「从 iCloud 恢复」。录音不在备份里，我们的服务器也看不到这些备份。</p>
+    <h3>换手机后，说法本和学习记录还在吗？</h3>
+    <p>在。「设置」里的「自动备份到 iCloud」默认打开，会把说法本、复盘卡、日记和打卡记录存到你自己的 iCloud；换手机或重装后，用同一个 Apple 账户登录，在「设置」点「从 iCloud 恢复」。录音不在备份里，我们的服务器也看不到这些备份。</p>
 
     <h3>怎么删除我的数据？</h3>
-    <p>在 App 的「设置 › 删除我的全部数据」，会清空手机上的数据，并删除我们服务器上和你有关的匿名记录。</p>
+    <p>在 App 的「设置 › 删除我的全部数据」，会清空本机和 iCloud 备份里的学习数据，并删除服务器上的相关匿名记录。</p>
   </section>
 
   <section id="en" lang="en">
+    <h2>Try a round with Pip</h2>
+    <p class="intro">How would you describe a chance meeting?<br><strong>I ran into an old friend at the café.</strong></p>
+    <p>On your first launch in version 2.3, tap “Try a practice round”. Choose a sample entry, answer Pip’s question and recall “ran into” in your own voice. The example doesn’t use the microphone, save progress or spend credits.</p>
+    <p>Tap “Look Around First” to skip. If you’ve already used SpeakBack, you’ll go straight to Today. Open Settings at the top right of Today and choose Quick guide to replay at any time.</p>
+    <h2>Practice with your own stories</h2>
+    <ol class="steps">
+      <li><h3>Start a voice journal</h3><p>On Today, open Journal, choose Record a voice entry and tap the mic. Say where you went and who you saw in English or Chinese. Tap Done to see an English entry. You can fix the transcript. Record again that day to add to the same page.</p></li>
+      <li><h3>Chat about an entry</h3><p>Open an entry and tap Chat about this entry. Check what you’re sharing before you start. You can also open Chat with Pip on Today and pick a free chat or role-play.</p></li>
+      <li><h3>Choose your pace</h3><p>Use Manual to edit before sending. On supported devices, choose Hands-free and pause for Pip to reply. Speak up to interrupt or turn on Give me more time for longer pauses. Use Manual if Hands-free is unavailable.</p></li>
+      <li><h3>Save useful phrases</h3><p>Tap Finish &amp; recap to review the whole chat for one credit. Read your suggestions and use the bookmarks to choose what to keep. Open Phrasebook to find the meanings and examples based on what you said.</p></li>
+      <li><h3>Recall the sentence</h3><p>Open Review from Today’s Quests. Read the meaning, hold the microphone and say the complete sentence. Tap Hint, then Next hint or Show Answer. You don’t have to record between hints. Listen to the example, then try it with a different place.</p></li>
+    </ol>
     <h2>Contact us</h2>
     <p>For questions, feedback or bug reports, email <a href="mailto:support@wuniverse.com">support@wuniverse.com</a>. Include your iPhone model, iOS version and a screenshot if you can.</p>
 
     <h2>FAQ</h2>
-    <h3>How do I start?</h3>
-    <p>There are two modes. Diary: tap the record button in the middle of the tab bar and talk about your day, in Chinese or English; the AI writes it up as an English diary entry and shows you more natural ways to say it. Chat: hold the record button (or tap Chat on Today) and the AI asks you fun questions, some about things from your diary; answer out loud or skip to the next one. Save the phrases you like with one tap. They become fill-in-the-blank cards made from your own sentences and come back in Review on day 1, 2, 4, 7, 15 and 30, and you can practice the day's cards again after reviewing.</p>
-
     <h3>It mishears me when I talk fast or casually</h3>
     <p>Use Cloud Transcription: the app asks once before your first recording and uses it by default once you agree. If you chose to keep it on your iPhone, turn on Cloud Transcription (More Accurate) in Settings. The recording goes in pieces through our server to a dedicated speech-to-text service (OpenAI or Microsoft Azure) and isn't kept. You can also tap any sentence on the transcript to fix it by hand; if you don't, the AI fixes misheard words from the context.</p>
 
@@ -73,7 +91,7 @@
     <p>Feedback cards, your English diary, chat questions and review checks are generated by Anthropic's Claude, which needs the transcribed text. Your audio is never sent to Claude. You can turn this off anytime in the app's Settings. See the <a href="privacy.html#en">Privacy Policy</a>.</p>
 
     <h3>What's the difference between Free and Pro?</h3>
-    <p>Free: 30 sessions a month; each recording that gets a feedback card counts as one. Review checks don't count toward the 30 (60 a day). Pro: no monthly limit (to prevent abuse, up to 40 feedback cards and 400 review checks a day). Pro is $5.99 a month or $49.99 a year (with a 1-week free trial). The phrase library and review cards are unlimited on both.</p>
+    <p>Free includes 30 feedback sessions per month and up to 60 AI review checks per day. Pro includes up to 40 feedback sessions and 400 AI review checks per day. Chat and voice services have separate daily limits. See the App Store purchase screen for local prices and trial eligibility.</p>
 
     <h3>How do I cancel my subscription?</h3>
     <p>Open iPhone Settings › your name › Subscriptions, choose SpeakBack, and tap Cancel Subscription. Cancel at least 24 hours before the current period ends to avoid renewal.</p>
@@ -88,7 +106,7 @@
     <p>Yes. Back Up to iCloud Automatically is on by default in Settings and saves your library, feedback cards, diary and streak to your own iCloud. On a new iPhone or after reinstalling, sign in with the same Apple Account and tap Restore from iCloud in Settings. Recordings aren't included, and our server can't see these backups.</p>
 
     <h3>How do I delete my data?</h3>
-    <p>In the app, go to Settings › Delete All My Data. This clears the data on your phone and deletes the anonymous record about you on our server.</p>
+    <p>In the app, go to Settings › Delete All My Data. This clears learning data from your device and iCloud backup and deletes your anonymous record on our server.</p>
   </section>
 </main>
 <footer>© 2026 IWAVE LLC</footer>
