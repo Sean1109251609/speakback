@@ -29,3 +29,21 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 20
   td:first-child { font-weight: 600; color: var(--deep); }
   td:last-child { color: var(--muted); }
 }
+
+.guide-page { --deep: #5228b5; --bg: #f6f4fc; --ink: #31254f; color: var(--ink); }
+.guide-page header { background: #eee8ff; color: var(--ink); padding: 24px 20px; }
+.guide-page header img { width: 84px; height: 84px; object-fit: contain; }
+.guide-page header p, .guide-page a { color: var(--deep); }
+.guide-page .intro { background: #f5f0ff; padding: 16px 20px; border-radius: 16px; color: var(--deep); margin: 14px 0; }
+.guide-page .intro strong { font: 750 1.2em/1.45 ui-rounded, system-ui, sans-serif; }
+.guide-page .steps { padding: 0; list-style: none; counter-reset: practice; }
+.guide-page .steps li { counter-increment: practice; position: relative; padding-left: 46px; margin: 20px 0; }
+.guide-page .steps li::before { content: counter(practice); position: absolute; left: 0; top: -2px; border-radius: 50%; width: 34px; text-align: center; color: #006755; background: #dffff8; font: 800 17px/34px ui-rounded, system-ui, sans-serif; }
+.guide-page h3 { color: var(--ink); }
+.guide-page section { scroll-margin-top: 14px; overflow-wrap: anywhere; }
+@media (max-width: 500px) {
+  .guide-page .wrap { padding-left: 12px; padding-right: 12px; }
+  .guide-page section { padding: 8px 17px 20px; }
+  .guide-page header h1 { font-size: 21px; }
+  .guide-page header img { width: 68px; height: 68px; }
+}
