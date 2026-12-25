@@ -20,7 +20,7 @@
   <nav class="lang"><a href="#zh">中文</a><a href="#en">English</a><a href="support.html">支持 Support</a></nav>
 
   <section id="zh" lang="zh-Hans">
-    <p class="muted">生效日期：2026 年 12 月 23 日</p>
+    <p class="muted">生效日期：2026 年 12 月 25 日</p>
     <p>「说过就会」（下称「本 App」）由 IWAVE LLC（下称「我们」）开发和运营。本政策说明本 App 会处理哪些数据、为什么处理、交给谁处理，以及你可以怎样删除它们。</p>
 
     <h2>一句话版本</h2>
@@ -28,7 +28,7 @@
       <li>第一次录音前，App 会问你要不要用「云端识别」。同意后，日记和回答问题的录音默认分段经过我们的服务器，发给语音转文字服务（OpenAI 或微软 Azure）转成文字；我们的服务器不保存录音。选择「只在手机上识别」或在「设置」里关掉，录音就只在你的手机上转成文字，转完自动删除，不会上传。</li>
       <li>免按键对练默认在手机上识别。只有同时开启「云端识别」和本次英文对练的「云端复听」，才会在你停顿后把短句或没听清的回答片段经我们的服务器发给 OpenAI 或微软 Azure 转写。每段最多 12 秒，手机不将它保存成录音文件。每次重新打开对练时，云端复听默认关闭。</li>
       <li>只有转好的文字（或你打的字）会经过我们的服务器发给 Anthropic 的 Claude，生成复盘卡、英文日记、对话题目和「和 Pip 聊」里 Pip 的回复；我们不保存这些文字。第一次使用前会征求你的同意。</li>
-      <li>「和 Pip 聊」时，为了写出 Pip 的每句回复，会发送这段对话的文字（最多 12 条）；聊一篇日记时，还会附上这篇日记的标题和你确认过的那段摘录。聊完后，整段对话的文字会发去生成复盘。</li>
+      <li>「和 Pip 聊」时，为了写出 Pip 的每句回复，会发送这段对话的文字（最多 12 条）和你今天想试着用上的说法（最多 3 个，来自你的说法本）；聊一篇日记时，还会附上这篇日记的标题和你确认过的那段摘录。聊完后，整段对话的文字会发去生成复盘。</li>
       <li>同意 AI 分析并开启「自然语音（AI 合成）」后，Pip 自动朗读回复和你点播示范时，要读的文字会经我们的服务器发给 OpenAI 合成语音。未配置 OpenAI 时使用微软 Azure。合成不需要你的录音，可在「设置」切换到手机朗读。</li>
       <li>如果录音或导入的录音里有别人说话，请先征得对方同意：他们说的话也会转成文字，一起发给 AI。</li>
       <li>没有注册、没有广告、没有追踪，我们不卖任何数据。</li>
@@ -38,16 +38,16 @@
     <h2>我们处理哪些数据</h2>
     <table>
       <tr><th>数据</th><th>是什么、为什么</th><th>保存在哪里、多久</th></tr>
-      <tr><td>你说的话转成的文字、你输入的文字</td><td>用来生成复盘卡、英文日记、复习填空卡和复习判断。在「对话模式」出题时，会附上你最近日记的文字和标题，好让问题和你自己的经历有关。随请求一起发送的还有你在 App 里选的英语水平和界面语言。只在你同意后发送。</td><td>经我们的服务器转发给 Anthropic 后即丢弃，我们不保存。Anthropic 的处理方式见下文。</td></tr>
-      <tr><td>「和 Pip 聊」的对话</td><td>Pip 每次回复前，发送这段对话的文字（最多 12 条，包括你说的和 Pip 说的）、你填的话题或练习目标，以及你选的英语水平和界面语言；聊一篇日记时，还会附上这篇日记的标题和你在聊天准备页确认的那段摘录，只发这一篇。聊完后，整段对话的文字会发去生成复盘。用语音回答时，录音的处理方式见下面的「录音」。只在你同意后发送。</td><td>经我们的服务器转发给 Anthropic 后即丢弃，我们不保存。</td></tr>
+      <tr><td>你说的话转成的文字、你输入的文字</td><td>用来生成复盘卡、英文日记、复习填空卡和复习判断。在「对话模式」出题时，会附上你最近日记的文字和标题，以及你今天想试着用上的说法（最多 3 个），好让问题和你自己的经历有关。随请求一起发送的还有你在 App 里选的英语水平和界面语言。只在你同意后发送。</td><td>经我们的服务器转发给 Anthropic 后即丢弃，我们不保存。Anthropic 的处理方式见下文。</td></tr>
+      <tr><td>「和 Pip 聊」的对话</td><td>Pip 每次回复前，发送这段对话的文字（最多 12 条，包括你说的和 Pip 说的）、你填的话题或练习目标、你今天想试着用上的说法（最多 3 个，来自你的说法本），以及你选的英语水平和界面语言；聊一篇日记时，还会附上这篇日记的标题和你在聊天准备页确认的那段摘录，只发这一篇。聊完后，整段对话的文字会发去生成复盘。用语音回答时，录音的处理方式见下面的「录音」。只在你同意后发送。</td><td>经我们的服务器转发给 Anthropic 后即丢弃，我们不保存。</td></tr>
       <tr><td>复习时说的答案</td><td>用 Apple 的本机语音识别（Speech 框架）在手机上转成文字，录音不离开手机。</td><td>不发送给我们，也不保存。</td></tr>
       <tr><td>录音</td><td>在「日记模式」讲今天的事、在「对话模式」回答问题、在「和 Pip 聊」里逐句用语音回答时录下的声音，以及你从其他 App 导入或分享进来的录音。如果你同意了「云端识别」（第一次录音前会问你，同意后默认使用，可以随时在「设置」里关掉），录音会按停顿切成小段，经过我们的服务器发给 OpenAI 的语音转文字服务（没有配置时改用微软 Azure 语音服务）转成文字；云端连不上时自动改用手机识别。没有同意或关掉时，用 Apple 的本机语音识别按中文和英文转成文字，全程不离开手机。App 不分析、不保存任何人的声音特征。</td><td>录音临时存在你的手机上，转成文字后自动删除（中途取消或处理失败也会删除）。打开云端识别时，我们的服务器只转发、不保存录音；OpenAI 和微软按各自的 API 条款处理，不会用来训练模型（OpenAI 可能为防止滥用保留最长 30 天后删除）。</td></tr>
       <tr><td>跟读录音（可选）</td><td>只有你在「设置」打开「跟读精准打分（微软 Azure）」后：跟读一个句子的这几秒录音会经过我们的服务器发给微软 Azure 语音服务，按音标打分。</td><td>打完分不保存，我们的服务器也不保存。没打开时只在手机上检查。</td></tr>
       <tr><td>朗读文字</td><td>逐句聊天、免按键对练朗读 Pip 回复，或点播说法、例句、复习、跟读等内容时，只发送要读的文字，可能包含你的原话或日记内容。需要同意 AI 分析并开启「自然语音（AI 合成）」（默认开启）。</td><td>经服务器转给 OpenAI 或微软 Azure 后即丢弃。合成音频缓存在手机上，重播时优先使用缓存。删除全部数据也会删除缓存。</td></tr>
       <tr><td>匿名账号 ID</td><td>App 第一次联网时自动生成的随机 ID，不包含姓名、邮箱或手机号，用来计算每天的使用次数。</td><td>我们的服务器，直到你删除数据。</td></tr>
-      <tr><td>使用次数</td><td>每月和每天生成了几张复盘卡、用了几次复习判断，用来执行免费版每月 30 次和 Pro 的每日上限。</td><td>我们的服务器，直到你删除数据。</td></tr>
-      <tr><td>订阅状态</td><td>如果你订阅了 Pro，App 会把订阅的原始交易号发给我们的服务器，向 Apple 核实是否有效。我们拿不到你的付款信息。</td><td>我们的服务器，直到你删除数据。</td></tr>
-      <tr><td>表达库、复盘卡、练习记录、录音文字</td><td>你的学习内容，包括录音转成的文字。</td><td>存在你的手机上；打开「自动备份到 iCloud」（默认打开）时，也会备份到你自己的 iCloud Drive 里这个 App 专用的文件夹，方便换手机时恢复。我们看不到，也不发给我们。</td></tr>
+      <tr><td>使用次数</td><td>每月和每天生成了几张复盘卡、用了几次复习判断，用来执行免费版每月 30 次和 Pro 的每日上限。为了网络断开后重试时不重复扣次数，还会记下每次复盘请求的一个编号（由请求内容算出的不可还原的摘要，不含文字本身）。</td><td>我们的服务器，直到你删除数据。</td></tr>
+      <tr><td>订阅状态</td><td>如果你订阅了 Pro，App 会把订阅的原始交易号发给我们的服务器，向 Apple 核实是否有效。为了防止一个订阅被无数个账号共用，服务器会记下最近 30 天用过这个订阅的匿名账号 ID 和最后使用时间（一个订阅最多 5 个账号）。我们拿不到你的付款信息。</td><td>我们的服务器，直到你删除数据。</td></tr>
+      <tr><td>表达库、复盘卡、练习记录、录音文字</td><td>你的学习内容，包括录音转成的文字。</td><td>存在你的手机上；打开「自动备份到 iCloud」（默认打开）时，也会备份到你自己的 iCloud Drive 里这个 App 专用的文件夹，方便换手机时恢复。说法本里的英文说法会随复盘、「和 Pip 聊」和出题的请求发送（用来判断你有没有用上、让 Pip 引导你用上），经服务器转发后即丢弃，我们不保存；其余内容我们看不到，也不发给我们。</td></tr>
     </table>
     <p>和大多数网络服务一样，我们的服务器托管商会自动保留短期的技术日志（例如 IP 地址和请求时间），只用于安全和排查故障。</p>
 
@@ -57,7 +57,7 @@
       <li><strong>OpenAI</strong>（语音转文字）：只在你打开「云端识别」后，接收录音片段并返回文字。根据 OpenAI 的 API 条款，它<strong>不会用这些数据训练模型</strong>。</li>
       <li><strong>OpenAI</strong> 合成 Pip 的回复和你点播的文字。合成时不会发送你的声音。未配置 OpenAI 时使用微软 Azure。</li>
       <li><strong>Microsoft</strong>（Azure AI 语音服务）：云端识别和自然语音的备用服务，以及你打开「跟读精准打分」后给跟读打分。根据微软的条款，它<strong>不会用这些数据训练模型</strong>。</li>
-      <li><strong>Supabase</strong>：托管我们的服务器和数据库（匿名账号 ID、使用次数、订阅状态）。</li>
+      <li><strong>Supabase</strong>：托管我们的服务器和数据库（匿名账号 ID、使用次数、订阅状态和用过这个订阅的账号）。</li>
       <li><strong>Apple</strong>：本机语音识别（只在手机上进行）、iCloud 备份和 App Store 付款。</li>
     </ul>
     <p>以上服务商只按我们的指示、为提供各自的服务处理数据，并受合同约束提供与本政策相同或更严格的保护。我们不向任何人出售或出租数据，不用数据做广告，也不跨 App 或网站追踪你。服务商可能在美国或其他国家处理数据。</p>
@@ -83,44 +83,44 @@
   </section>
 
   <section id="en" lang="en">
-    <p class="muted">Effective date: December 23, 2026</p>
+    <p class="muted">Effective date: December 25, 2026</p>
     <p>SpeakBack (说过就会, "the app") is developed and operated by IWAVE LLC ("we"). This policy explains what data the app handles, why, who processes it, and how you can delete it.</p>
 
     <h2>In short</h2>
     <ul>
-      <li>Before your first recording, the app asks whether to use Cloud Transcription. If you agree, diary and answer recordings go in pieces through our server to a speech-to-text service (OpenAI or Microsoft Azure) by default. Our server doesn't keep them. If you choose to keep it on your iPhone, or turn it off in Settings, recordings are turned into text on your phone and deleted afterwards; they are never uploaded.</li>
-      <li>Hands-free practice starts with on-device captions. Only when both Cloud Transcription and cloud recheck for this English chat are enabled do short or unclear replies go through our server to OpenAI or Microsoft Azure after a pause. Clips are at most 12 seconds and are never saved as audio files on the phone. Recheck resets to off each time you reopen a chat.</li>
-      <li>Only the transcribed text (or text you type) goes through our server to Anthropic's Claude to create feedback cards, your English diary, chat questions and Pip's replies in Chat with Pip. We don't store that text. The app asks for your permission before the first use.</li>
-      <li>In Chat with Pip, each time Pip replies, the app sends the text of the conversation (up to 12 messages). When you chat about a diary entry, it also sends the entry's title and the excerpt you confirmed. When you finish, the text of the whole conversation is sent to create your recap.</li>
+      <li>Before your first recording, the app asks whether to use Cloud transcription. If you agree, journal and answer recordings go in pieces through our server to a speech-to-text service (OpenAI or Microsoft Azure) by default. Our server doesn't keep them. If you choose to keep it on your iPhone, or turn it off in Settings, recordings are turned into text on your phone and deleted afterwards; they are never uploaded.</li>
+      <li>Hands-free practice starts with on-device captions. Only when both Cloud transcription and cloud recheck for this English chat are enabled do short or unclear replies go through our server to OpenAI or Microsoft Azure after a pause. Clips are at most 12 seconds and are never saved as audio files on the phone. Recheck resets to off each time you reopen a chat.</li>
+      <li>Only the transcribed text (or text you type) goes through our server to Anthropic's Claude to create feedback cards, your English journal entries, chat questions and Pip's replies in Chat with Pip. We don't store that text. The app asks for your permission before the first use.</li>
+      <li>In Chat with Pip, each time Pip replies, the app sends the text of the conversation (up to 12 messages) and the phrases you're trying to use today (up to 3, from your phrasebook). When you chat about a journal entry, it also sends the entry's title and the excerpt you confirmed. When you finish, the text of the whole conversation is sent to create your recap.</li>
       <li>With AI consent and Natural voice (AI-generated) enabled, text read aloud by Pip or on request goes through our server to OpenAI for speech synthesis. Microsoft Azure is used if OpenAI is not configured. Synthesis never needs your recording. You can switch to the device voice in Settings.</li>
       <li>If other people can be heard in a recording, or one you import, ask them first: what they say is also turned into text and sent to the AI.</li>
       <li>No sign-up, no ads, no tracking. We don't sell any data.</li>
-      <li>Settings › Delete All My Data removes everything about you on your phone and on our server.</li>
+      <li>Settings › Delete all my data removes everything about you on your phone and on our server.</li>
     </ul>
 
     <h2>What we handle</h2>
     <table>
       <tr><th>Data</th><th>What it is and why</th><th>Where it's kept and for how long</th></tr>
-      <tr><td>Text of what you say or type</td><td>Used to create feedback cards, your English diary, fill-in-the-blank review cards and review checks. For Chat questions, the text and titles of your recent diary entries are sent too, so the questions can be about your own life. The English level and app language you chose are sent along with it. Sent only after you agree.</td><td>Forwarded by our server to Anthropic, then discarded. We don't keep it. See below for Anthropic.</td></tr>
-      <tr><td>Chat with Pip</td><td>Each time Pip replies, the app sends the text of the conversation (up to 12 messages, yours and Pip's), the topic or practice goal you entered, and the English level and app language you chose. When you chat about a diary entry, it also sends that one entry's title and the excerpt you confirmed before the chat. When you finish, the text of the whole conversation is sent to create your recap. For spoken replies, see Recordings below. Sent only after you agree.</td><td>Forwarded by our server to Anthropic, then discarded. We don't keep it.</td></tr>
+      <tr><td>Text of what you say or type</td><td>Used to create feedback cards, your English journal entries, fill-in-the-blank review cards and review checks. For Chat questions, the text and titles of your recent journal entries and the phrases you're trying to use today (up to 3) are sent too, so the questions can be about your own life. The English level and app language you chose are sent along with it. Sent only after you agree.</td><td>Forwarded by our server to Anthropic, then discarded. We don't keep it. See below for Anthropic.</td></tr>
+      <tr><td>Chat with Pip</td><td>Each time Pip replies, the app sends the text of the conversation (up to 12 messages, yours and Pip's), the topic or practice goal you entered, the phrases you're trying to use today (up to 3, from your phrasebook), and the English level and app language you chose. When you chat about a journal entry, it also sends that one entry's title and the excerpt you confirmed before the chat. When you finish, the text of the whole conversation is sent to create your recap. For spoken replies, see Recordings below. Sent only after you agree.</td><td>Forwarded by our server to Anthropic, then discarded. We don't keep it.</td></tr>
       <tr><td>Spoken review answers</td><td>Turned into text on your iPhone by Apple's on-device speech recognition (Speech framework). The audio never leaves your phone.</td><td>Never sent to us or stored.</td></tr>
-      <tr><td>Recordings</td><td>What you record in Diary mode, when answering a question in Chat mode or when replying to Pip by voice one turn at a time in Chat with Pip, and recordings you import or share from other apps. If you agree to Cloud Transcription (the app asks before your first recording; once you agree it's used by default, and you can turn it off in Settings at any time), the recording is cut into short pieces at the pauses and sent through our server to OpenAI's speech-to-text service (or Microsoft Azure's, if OpenAI isn't set up). If the cloud can't be reached, the phone does it instead. Without Cloud Transcription, recordings are turned into Chinese and English text with Apple's on-device speech recognition, and none of it leaves your phone. The app never analyzes or stores anyone's voiceprint.</td><td>Kept on your phone for a short time and deleted once it has been turned into text (also when you cancel or processing fails). With Cloud Transcription on, our server passes the pieces on and keeps nothing; OpenAI and Microsoft handle them under their API terms and don't train models on them (OpenAI may keep them for up to 30 days for abuse monitoring, then deletes them).</td></tr>
-      <tr><td>Read-aloud recordings (optional)</td><td>Only if you turn on Detailed Read-Aloud Scoring (Microsoft Azure) in Settings: the few seconds of you reading a sentence go through our server to Microsoft Azure's speech service to be scored sound by sound.</td><td>Not kept after scoring, by Microsoft or by our server. With it off, the check runs on your phone only.</td></tr>
-      <tr><td>Text read aloud</td><td>In turn-based and hands-free chat, Pip can read replies automatically. You can also play phrases, examples, reviews and shadowing demonstrations. Only the text to be read is sent, which may include your own words or diary content. Requires AI consent and Natural voice (AI-generated), enabled by default.</td><td>Forwarded to OpenAI or Microsoft Azure and discarded by our server. Synthesized audio is cached on your phone for replay. Deleting all data clears the cache.</td></tr>
+      <tr><td>Recordings</td><td>What you record in Journal mode, when answering a question in Chat mode or when replying to Pip by voice one turn at a time in Chat with Pip, and recordings you import or share from other apps. If you agree to Cloud transcription (the app asks before your first recording; once you agree it's used by default, and you can turn it off in Settings at any time), the recording is cut into short pieces at the pauses and sent through our server to OpenAI's speech-to-text service (or Microsoft Azure's, if OpenAI isn't set up). If the cloud can't be reached, the phone does it instead. Without Cloud transcription, recordings are turned into Chinese and English text with Apple's on-device speech recognition, and none of it leaves your phone. The app never analyzes or stores anyone's voiceprint.</td><td>Kept on your phone for a short time and deleted once it has been turned into text (also when you cancel or processing fails). With Cloud transcription on, our server passes the pieces on and keeps nothing; OpenAI and Microsoft handle them under their API terms and don't train models on them (OpenAI may keep them for up to 30 days for abuse monitoring, then deletes them).</td></tr>
+      <tr><td>Read-aloud recordings (optional)</td><td>Only if you turn on Detailed read-aloud scoring (Microsoft Azure) in Settings: the few seconds of you reading a sentence go through our server to Microsoft Azure's speech service to be scored sound by sound.</td><td>Not kept after scoring, by Microsoft or by our server. With it off, the check runs on your phone only.</td></tr>
+      <tr><td>Text read aloud</td><td>In turn-based and hands-free chat, Pip can read replies automatically. You can also play phrases, examples, reviews and shadowing demonstrations. Only the text to be read is sent, which may include your own words or journal content. Requires AI consent and Natural voice (AI-generated), enabled by default.</td><td>Forwarded to OpenAI or Microsoft Azure and discarded by our server. Synthesized audio is cached on your phone for replay. Deleting all data clears the cache.</td></tr>
       <tr><td>Anonymous account ID</td><td>A random ID created when the app first goes online. It has no name, email or phone number. Used to count daily use.</td><td>Our server, until you delete your data.</td></tr>
-      <tr><td>Usage counts</td><td>How many times this month and today you used each AI feature, to apply the free plan's 30 sessions a month and the Pro daily limits.</td><td>Our server, until you delete your data.</td></tr>
-      <tr><td>Subscription status</td><td>If you subscribe to Pro, the app sends the original transaction ID to our server so we can check it with Apple. We never see your payment details.</td><td>Our server, until you delete your data.</td></tr>
-      <tr><td>Phrase library, feedback cards, practice history, transcripts</td><td>Your learning content, including the text of your recordings.</td><td>On your iPhone. With Back Up to iCloud Automatically on (the default), also in this app's own folder in your iCloud Drive, so you can restore it on a new phone. We can't see it, and it's never sent to us.</td></tr>
+      <tr><td>Usage counts</td><td>How many times this month and today you used each AI feature, to apply the free plan's 30 sessions a month and the Pro daily limits. So that a retry after a dropped connection isn't counted twice, we also keep an ID for each feedback request (a one-way digest of the request, not the text itself).</td><td>Our server, until you delete your data.</td></tr>
+      <tr><td>Subscription status</td><td>If you subscribe to Pro, the app sends the original transaction ID to our server so we can check it with Apple. So that one subscription can't be shared by unlimited accounts, our server records which anonymous account IDs used it in the last 30 days and when (up to 5 accounts per subscription). We never see your payment details.</td><td>Our server, until you delete your data.</td></tr>
+      <tr><td>Phrase library, feedback cards, practice history, transcripts</td><td>Your learning content, including the text of your recordings.</td><td>On your iPhone. With Back up to iCloud automatically on (the default), also in this app's own folder in your iCloud Drive, so you can restore it on a new phone. The English phrases in your phrasebook are sent with feedback, Chat with Pip and question requests (to tell whether you used them and to help Pip steer you toward them); our server passes them on and keeps nothing. We can't see the rest, and it's never sent to us.</td></tr>
     </table>
     <p>Like most online services, our hosting provider automatically keeps short-lived technical logs (such as IP address and request time) for security and troubleshooting.</p>
 
     <h2>Who processes it</h2>
     <ul>
       <li><strong>Anthropic, PBC</strong> (Claude AI) receives your text and generates your recaps and Pip's replies. Under Anthropic's commercial terms it processes this content only to provide the service to us, treats it as confidential, and <strong>does not train its models on it</strong>.</li>
-      <li><strong>OpenAI</strong> (speech to text), only with Cloud Transcription on, receives pieces of the recording and returns the text. Under OpenAI's API terms it <strong>does not train its models on this data</strong>.</li>
+      <li><strong>OpenAI</strong> (speech to text), only with Cloud transcription on, receives pieces of the recording and returns the text. Under OpenAI's API terms it <strong>does not train its models on this data</strong>.</li>
       <li><strong>OpenAI</strong> synthesizes Pip’s spoken replies and text you choose to play. Synthesis does not send your voice. Microsoft Azure is used if OpenAI is not configured.</li>
-      <li><strong>Microsoft</strong> (Azure AI Speech) is the backup service for Cloud Transcription and Natural Voice, and scores read-aloud recordings if you turn on Detailed Read-Aloud Scoring. Under Microsoft's terms it <strong>does not train its models on this data</strong>.</li>
-      <li><strong>Supabase</strong> hosts our server and database (anonymous account ID, usage counts, subscription status).</li>
+      <li><strong>Microsoft</strong> (Azure AI Speech) is the backup service for Cloud transcription and Natural voice, and scores read-aloud recordings if you turn on Detailed read-aloud scoring. Under Microsoft's terms it <strong>does not train its models on this data</strong>.</li>
+      <li><strong>Supabase</strong> hosts our server and database (anonymous account ID, usage counts, subscription status and the accounts that used it).</li>
       <li><strong>Apple</strong> provides on-device speech recognition, iCloud backup and App Store payments.</li>
     </ul>
     <p>These providers process data only on our instructions to provide their service, and are bound by contract to protect it at least as well as this policy does. We don't sell or rent data, use it for advertising, or track you across other apps or websites. Providers may process data in the United States or other countries.</p>
@@ -128,10 +128,10 @@
     <h2>Your choices</h2>
     <ul>
       <li><strong>Stop sending text to AI</strong>: turn off Allow Sending Text to AI in Settings. Feedback cards and review checks then stop working; your library and review cards still work.</li>
-      <li><strong>Keep recordings on your phone</strong>: turn off Cloud Transcription (More Accurate) and Detailed Read-Aloud Scoring (Microsoft Azure) in Settings.</li>
+      <li><strong>Keep recordings on your phone</strong>: turn off Cloud transcription and Detailed read-aloud scoring (Microsoft Azure) in Settings.</li>
       <li><strong>Use the device voice.</strong> Turn off Natural voice (AI-generated) in Settings or chat setup to keep reading text off the speech synthesis service.</li>
-      <li><strong>No iCloud backup</strong>: turn off Back Up to iCloud Automatically in Settings.</li>
-      <li><strong>Delete all data</strong>: Settings › Delete All My Data clears the data on your phone (including any recording not yet processed) and deletes the anonymous account, usage counts and subscription status on our server. It doesn't cancel a subscription; do that in iPhone Settings › your name › Subscriptions.</li>
+      <li><strong>No iCloud backup</strong>: turn off Back up to iCloud automatically in Settings.</li>
+      <li><strong>Delete all data</strong>: Settings › Delete all my data clears the data on your phone (including any recording not yet processed) and deletes the anonymous account, usage counts and subscription status on our server. It doesn't cancel a subscription; do that in iPhone Settings › your name › Subscriptions.</li>
       <li>Deleting the app removes the data on your phone. To remove the anonymous record on our server, use the option above before deleting the app, or email us.</li>
     </ul>
 

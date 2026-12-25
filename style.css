@@ -47,3 +47,10 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 20
   .guide-page header h1 { font-size: 21px; }
   .guide-page header img { width: 68px; height: 68px; }
 }
+
+/* The download page (index.html). */
+.home-page .pip { display: block; width: 120px; height: 120px; object-fit: contain; margin: 14px auto 0; }
+.home-page .cta { margin: 18px 0; }
+.home-page .store { display: inline-block; background: var(--deep); color: #fff; text-decoration: none; padding: 13px 22px; border-radius: 14px; font: 750 17px/1.3 ui-rounded, system-ui, sans-serif; }
+.home-page .store:hover, .home-page .store:focus-visible { background: #3f1d93; }
+.home-page .links { text-align: center; font-size: 15px; }
